@@ -33,5 +33,5 @@ Cet ordinateur, c'est lui qui sait quelle couleur il faut donner à chaque pixel
 
 L'ordinateur d'Arbalet possède une variante de Linux nommée Xubuntu. A la différence de Windows ou MacOS qui désigne un seul système d'exploitation, Linux est une famille complète, et comporte de nombreuses variantes chacune avec leurs points forts et leurs points faibles, les rendant mieux adaptés à certains usages et moins à d'autres. Une variante de Linux est nommée une _distribution Linux_. La nôtre s'appelle Xubuntu.
 
-Sur cet ordinateur, le logiciel de pilotage d'Arbalet a été installé et les icônes se trouvent sur le bureau. Les explications du logiciel se trouvent ici.
+Sur cet ordinateur, le logiciel de pilotage d'Arbalet a été installé et les icônes se trouvent sur le bureau. [Les explications du logiciel se trouvent ici](https://github.com/fablab127/arbasdk/wiki/Le-logiciel-Arbalet).
 
