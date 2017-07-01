@@ -35,4 +35,4 @@ Le notebook permet de programmer soi-même arbalet en langage Python. "Notebook"
 
 Au démarrage le notebook affiche le contenu du bloc-notes : il comporte 3 notes qui sont en fait les 3 tutoriels qui permettent aux utilisateurs de se faire la main avec la programmation sur Arbalet. Cliquer sur une note l'ouvre dans un nouvel onglet. Il est possible de créer une nouvelle note avec le bouton "New".
 
-La programmation d'Arbalet en langage Python via le notebook est expliqué ici. 
+La programmation d'Arbalet en langage Python via le notebook est expliqué [dans un chapitre dédié](https://github.com/fablab127/arbasdk/wiki/Programmation-Python). 
