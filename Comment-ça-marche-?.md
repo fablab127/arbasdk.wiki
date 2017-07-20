@@ -29,7 +29,9 @@ Il existe des tas de microcontrôleurs, le nôtre est un Arduino, qui est très 
 Par contre, le microcontrôleur ne permet pas de brancher d'écran, ni de clavier ou de souris, pour le programmer on passe par un ordinateur. Ca tombe bien, il y en a un sur l'étagère d'Arbalet 127 !
 
 ## L'ordinateur de pilotage
-Cet ordinateur, c'est lui qui sait quelle couleur il faut donner à chaque pixel, en fonction du jeu qui est en train de tourner. Le microcontrôleur lui, ne fait que transmettre le signal aux LEDs, rien de plus. L'intellignece est dans l'ordinateur, c'est lui qui compte les points, qui passe au jeu suivant quand vous en avez marre ou qui guide le Snake quand il est en mode automatique. Le microcontrôleur aurait pû exécuter une part de l'intelligence en question, c'est simplement un choix de conception lié à la dimension pédagogique d'Arbalet. La contrepartie est qu'Arbalet 127 ne peut pas fonctionner si aucun ordinateur n'est branché. 
+Cet ordinateur, c'est lui qui sait quelle couleur il faut donner à chaque pixel, en fonction du jeu qui est en train de tourner. Le microcontrôleur lui, ne fait que transmettre le signal aux LEDs, rien de plus. L'intelligence est dans l'ordinateur, c'est lui qui compte les points, qui passe au jeu suivant quand vous en avez marre ou qui guide le Snake quand il est en mode automatique.
+
+Le microcontrôleur pourrait en vérité faire fonctionner tous les jeux et animations seul, sans ordinateur, même s'il est moins puissant. La présence de l'ordinateur c'est simplement un choix de conception lié à la dimension pédagogique d'Arbalet. La contrepartie est qu'Arbalet 127 ne peut pas fonctionner si aucun ordinateur n'est branché. 
 
 L'ordinateur d'Arbalet possède une variante de Linux nommée Xubuntu. A la différence de Windows ou MacOS qui désigne un seul système d'exploitation, Linux est une famille complète, et comporte de nombreuses variantes chacune avec leurs points forts et leurs points faibles, les rendant mieux adaptés à certains usages et moins à d'autres. Une variante de Linux est nommée une _distribution Linux_. La nôtre s'appelle Xubuntu.
 
