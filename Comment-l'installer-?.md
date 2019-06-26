@@ -9,7 +9,7 @@ Ensuite ouvrir le "_git bash prompt_" à partir de son icône dans le menu Windo
 
 Tapez la commande suivante dans ce terminal :
 
-* `pip install ipython` (Appuyer sur ENTRER pour valider la commande)
+* `pip install jupyter` (Appuyer sur ENTRER pour valider la commande)
 
 Vous pouvez ensuite sauter à l'étape 2, toujours à partir de ce terminal, en sachant que :
 
@@ -21,7 +21,7 @@ Les distributions testées sont : Ubuntu 14.04 x64, Ubuntu 16.04, Linux Mint x64
 
 D'abord installer les dépendances :
 ```
-sudo apt-get install git python2.7 python-setuptools ipython-notebook python-pygame python-numpy python-xlib python-bottle python-opencv python-pyaudio libportaudio-dev python-dev
+sudo apt-get install git python2.7 python-setuptools jupyter-notebook python-pygame python-numpy python-xlib python-bottle python-opencv python-pyaudio libportaudio-dev python-dev
 ```
 
 # 2. Installer le SDK et les applications
@@ -74,11 +74,12 @@ Toutes les applications individuelles sont dans `arbalet.apps`, mais d'autres ou
 * Faites fonctionner toutes les applications Arbalet en boucle (mode démo) grâce au séquenceur : `python -m arbalet.tools.sequencer -o`. Appuyez sur le bouton `back` du joystick pour changer d'application ou sur `start` pour redémarrer la même applicaiton (rejouer). 
 * Démarrez le serveur [Snap](https://github.com/arbalet-project/arbadoc/wiki/Meta-applications#arbasnap) pour programmer Arbalet 127 grâce au langage de programmation visuel Snap équivalent à Scratch : `python -m arbalet.tools.snap -o`. Plus d'info [ici](https://github.com/arbalet-project/arbadoc/wiki/Meta-applications#arbasnap).
 
-## Maintenant je veux créer mon app
-Pour prendre en main le SDK Python, commencez par suivre les 3 tutoriaux basiques pour Python. Ce sont des [ notebooks interactifs](http://ipython.org/notebook.html) qui permettent d'exécuter chaque ligne de code dans une cellule. Si vous visualisez le tutoriel en ligne vous pouvez le lire mais pas l'exécuter. Pour l'exécuter sur votre ordinateur taper :
+# 3. Maintenant je veux créer mon app
+## Prendre en main le SDK Python 2.7 avec Jupyter
+Pour prendre en main le SDK Python, commencez par suivre les 3 tutoriaux basiques pour Python. Ce sont des scripts interactifs qui permettent d'exécuter chaque ligne de code dans une cellule. Si vous visualisez le tutoriel en ligne vous pouvez le lire mais pas l'exécuter. Pour l'exécuter sur votre ordinateur taper :
 ```
 ~ $ cd ~/Arbalet/arbadoc/notebooks/en
-~/Arbalet/arbadoc/notebooks/en $ ipython notebook
+~/Arbalet/arbadoc/notebooks/en $ jupyter notebook
 # Votre navigateur Web devrait s'ouvrir automatiquement, cliquez sur le premier tutoriel
 ```
 Si vous souhaitez uniquement lire les tutoriels en ligne, cliquez ici :
@@ -86,3 +87,9 @@ Si vous souhaitez uniquement lire les tutoriels en ligne, cliquez ici :
 * [1. Prise en main](https://github.com/arbalet-project/arbadoc/blob/master/notebooks/en/1.getting_started.ipynb)
 * [2. Pixels, taille et couleurs](https://github.com/arbalet-project/arbadoc/blob/master/notebooks/en/2.pixels_size_and_colors.ipynb)
 * [3. Créer une app autonome](https://github.com/arbalet-project/arbadoc/blob/master/notebooks/en/3.create_an_arbapp.ipynb)
+
+## Créez un raccourci Jupyter Notebook sur votre bureau
+Sous Windows copiez/coller un raccourci existant puis faîtes clic droit > Propriétés.
+Dans la cible, indiquez le chemin vers le fichier EXE de jupyter notebook.
+Dans `S'exécute dans`, indiquez le chemin vers `Arbalet/arbadoc/notebooks/en`
+Cliquez sur le bouton de changement d'icône pour mettre [celui-ci](https://avatars1.githubusercontent.com/u/12650348) et ainsi le reconnaître plus facilement.
