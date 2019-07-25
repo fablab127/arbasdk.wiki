@@ -2,19 +2,34 @@
 ## 1.1. Sous Windows
 Le support sous Windows est encore expérimental, mais les fonctionnalités principales fonctionnent, bien que légèrement plus compliquées à installer que sous Linux. Voici les premières étapes :
 
-* Installer [python pour Windows](https://www.python.org/downloads/windows/) en cochant la case "**Ajouter Python au PATH**"
+* Installer [Python 2 pour Windows](https://www.python.org/downloads/windows/) (V2.7.x), ne pas oublier de cocher la case "**Ajouter Python au PATH**" lors de l'installation
 * Installer [git pour Windows](https://git-scm.com/download/win)
-* Installer [pygame pour Windows](http://pygame.org/download.shtml), la dernière version pour Python 2.7 convient très bien
+
 Ensuite ouvrir le "_git bash prompt_" à partir de son icône dans le menu Windows. Ceci ouvre un terminal compatible avec un grand nombre d'outils Linux.
 
-Tapez la commande suivante dans ce terminal :
+Continuer l'installation dans le terminal :
+* Installer [pygame pour Windows](http://pygame.org/download.shtml) en tapant la commande `pip2 install pygame` (Appuyer sur ENTRER pour valider la commande)
 
-* `pip install jupyter` (Appuyer sur ENTRER pour valider la commande)
+* Installer [jupyter](https://jupyter.org/) en tapant la commande`pip2 install jupyter` (Appuyer sur ENTRER pour valider la commande)
 
-Vous pouvez ensuite sauter à l'étape 2, toujours à partir de ce terminal, en sachant que :
-
-* Si des erreurs surviennent en clônant les dépôts (`git clone`), éliminez le suffixe `.git` dans l'URL et ressayez
-* Toujours éliminer le mot clé `sudo` au début des commandes, outil qui n'existe pas sous Windows
+Vous pouvez ensuite continuer à installer le SDK et les applications, toujours à partir de ce terminal, avec les lignes de commandes suivantes :
+```
+~ $ mkdir Arbalet && cd Arbalet
+~/Arbalet $ git clone --recursive https://github.com/fablab127/arbasdk.git -b dev
+~/Arbalet $ git clone https://github.com/fablab127/arbapps.git -b dev
+~/Arbalet $ git clone https://github.com/fablab127/arbadoc.git -b dev
+```
+Après avoir télécharger le logiciel Arbalet nous allons installer le SDK Arbalet (Software Development Kit) :
+```
+~/Arbalet $ cd arbasdk
+~/Arbalet/arbasdk $ pip2 install . 
+```
+Les applications Arbalet (animations, jeux, ...) peuvent également être installées, pour ce faire :
+```
+~/Arbalet $ cd arbapps
+~/Arbalet/arbapps $ pip2 install .  
+```
+En sachant que si des erreurs surviennent en clônant les dépôts (`git clone`), éliminez le suffixe `.git` dans l'URL et ressayez
 
 ## 1.2 Sous Linux
 Les distributions testées sont : Ubuntu 14.04 x64, Ubuntu 16.04, Linux Mint x64, Raspbian Jessie, mais l'installation devrait bien se passer sur n'importe quelle plateforme Linux en adaptant les commandes à celle-ci.
